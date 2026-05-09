@@ -1,0 +1,15 @@
+Keylogger Pro v2.0
+
+Copyright (c) 2026 Abhinav
+
+You should choose an open-source license and paste its full text here.
+Common choices include:
+
+- MIT License
+- Apache License 2.0
+- GNU General Public License v3.0
+
+You can find official license texts and guidance at:
+https://choosealicense.com/
+
+Replace this placeholder with the exact text of your chosen license.
